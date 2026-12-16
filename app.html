@@ -174,7 +174,7 @@ textarea{width:100%;min-height:64px;resize:vertical}
   <footer class="foot" id="foot"></footer>
 </div>
 <script>
-window.__BUILD__ = {"version": "0.1.0", "commit": "nogit-dirty", "built": "2026-12-16 20:42"};
+window.__BUILD__ = {"version": "0.1.0", "commit": "6296f5d", "built": "2026-12-16 20:44"};
 window.FW_CHROME = { fullWidth: true, hideHostClose: false,
   initOptions(o) { if (this.hideHostClose) o.hideCloseButton = true; return o; },
   apply(ext) { const d = document.documentElement; d.classList.add('fw-embedded');
@@ -395,7 +395,7 @@ function checkSeries(g) {
   if (loc) out.push(["wn", "Scout image. Not usually needed; left out unless you tick it."]);
   const burned = /^YES$/i.test(m.BurnedInAnnotation) || /^(US|SC|XC|ES|OT|SR)$/.test(m.Modality) || /dose|report|screen/i.test(m.SeriesDescription);
   if (burned) out.push(["bd", "May show a name or date in the image itself (burned-in text). Left out unless you tick it."]);
-  if (m.PatientName || m.PatientBirthDate || m.InstitutionName) out.push(["wn", "Header still has " + ["PatientName", "PatientBirthDate", "InstitutionName"].filter(k => m[k]).map(k => k.replace(/([a-z])([A-Z])/g, "$1 $2").toLowerCase()).join(", ") + ". Flywheel Upload removes these; this harness does not (see the note above)."]);
+  if (m.PatientName || m.PatientBirthDate || m.InstitutionName) out.push(["wn", "Header still has " + ["PatientName", "PatientBirthDate", "InstitutionName"].filter(k => m[k]).map(k => k.replace(/([a-z])([A-Z])/g, "$1 $2").toLowerCase()).join(", ") + (S.live ? ". Flywheel Upload removes these; this harness does not (see the note above)." : ". The project's de-identification profile removes these.")]);
   if (g.include == null) g.include = !loc && !burned;
   g.checks = out;
 }
@@ -528,7 +528,7 @@ function renderWizard() {
       ${ready2 ? `<div class="drop" id="drop"><span class="vi vi-download" style="transform:rotate(180deg)"></span><b>Drag & Drop</b><div class="hint">Drop files or a folder here, or choose them.</div>
         <div class="row" style="justify-content:center"><label class="btn sec"><input type="file" id="pickFolder" webkitdirectory multiple hidden>Add Folder</label><label class="btn sec"><input type="file" id="pickFiles" multiple hidden>Add Files</label>${S.ext.demo ? `<button class="btn sec" data-a="samples">Add Sample Files</button>` : ""}</div>
         ${w.reading ? `<div class="hint">Reading headers ${w.reading.done} of ${w.reading.total}…</div>` : ""}
-        ${w.series.length ? `<div class="ser">${w.series.map((g, i) => `<div class="r"><input type="checkbox" data-a="inc" data-i="${i}" ${g.include ? "checked" : ""} aria-label="Include ${esc(g.other ? "other files" : g.meta.SeriesDescription)}"><div><b>${esc(g.other ? "Other files" : (g.meta.SeriesDescription || "Series") + " · " + (g.meta.Modality || ""))}</b> <span class="hint" style="display:inline">${g.files.length} files · ${fmtSize(g.files.reduce((n, f) => n + (f.size || 0), 0))}</span>${(g.checks || []).map(([c, t]) => `<div class="chk ${c}">${c === "ok" ? "✓" : c === "bd" ? "✕" : "!"} ${esc(t)}</div>`).join("")}</div><button class="ib" data-a="rmSer" data-i="${i}" aria-label="Remove"><span class="vi vi-close"></span></button></div>`).join("")}</div>` : ""}
+        ${w.series.length ? `<div class="ser">${w.series.map((g, i) => `<div class="r"><input type="checkbox" data-a="inc" data-i="${i}" ${g.include ? "checked" : ""} aria-label="Include ${esc(g.other ? "other files" : g.meta.SeriesDescription)}"><div><b>${esc(g.other ? "Other files" : (g.meta.SeriesDescription || "Series") + " · " + (g.meta.Modality || ""))}</b> <span class="hint" style="display:inline">${g.files.length} ${g.files.length === 1 ? "file" : "files"} · ${fmtSize(g.files.reduce((n, f) => n + (f.size || 0), 0))}</span>${(g.checks || []).map(([c, t]) => `<div class="chk ${c}">${c === "ok" ? "✓" : c === "bd" ? "✕" : "!"} ${esc(t)}</div>`).join("")}</div><button class="ib" data-a="rmSer" data-i="${i}" aria-label="Remove"><span class="vi vi-close"></span></button></div>`).join("")}</div>` : ""}
       </div>` : ""}
       ${q ? `<label class="fld" style="display:block;margin-top:12px"><span style="font-weight:600;font-size:13px">Note to the ${esc((ROLE[q.from] || "reviewer").toLowerCase())} (optional)</span><textarea id="note" placeholder="What you changed, in a sentence.">${esc(w.note)}</textarea></label>` : ""}
       <div class="row">${q ? `<span><button class="btn txt" data-a="reply" data-q="${esc(q.id)}">Reply without files</button><button class="btn txt" data-a="cant" data-q="${esc(q.id)}">Can't provide this</button></span>` : "<span></span>"}
@@ -656,7 +656,7 @@ setInterval(refresh, 30000);
 /* ---------- Boot ---------- */
 async function boot() {
   $("#proj").onchange = e => { S.queries = []; S.sessions = {}; S.acqs = {}; loadSite(e.target.value); };
-  const u = new URL(location.href), wantDemo = u.searchParams.get("demo") === "1" || location.hash === "#demo" || window.parent === window;
+  const u = new URL(location.href), wantDemo = window.__FORCE_DEMO__ || u.searchParams.get("demo") === "1" || location.hash === "#demo" || window.parent === window;
   if (wantDemo) { S.ext = window.SU_DEMO.ext; S.live = false; if (location.hash === "#demo") history.replaceState(null, "", "#/queue"); }
   else {
     try {
