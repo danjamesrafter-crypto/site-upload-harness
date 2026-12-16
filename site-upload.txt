@@ -1,0 +1,1 @@
+Launcher for the Site Upload app. Attach to a site's project and use Launch In > Site Upload from this file's menu. Contains no data.

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" class="vision-dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Site Upload</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>/*VISION*/</style>
+<style>/*APPCSS*/</style>
+<script src="https://cdn.flywheel.io/sdk/extension/flywheel-extension-0.14.9.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dicom-parser@1.8.21/dist/dicomParser.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+</head><body>
+<div class="app">
+  <header class="top">
+    <span class="mk"><!--LOGO--></span><h1>Site Upload</h1>
+    <select id="proj" class="sel" aria-label="Site (project)"></select>
+    <span id="modeTag" class="tag demo">Demo</span>
+    <span class="sp"></span>
+    <button class="ib" data-a="side" data-s="diag" aria-label="Diagnostics" title="Diagnostics" aria-pressed="false"><span class="vi vi-settings-gear"></span></button>
+    <button class="ib" data-a="side" data-s="info" aria-label="Info" title="Info and About" aria-pressed="false"><span class="vi vi-information-circle"></span></button>
+  </header>
+  <div class="body"><main class="main" id="main"><div class="col"><div class="card"><p class="sub">Loading…</p></div></div></main><aside id="side" class="side"></aside></div>
+  <footer class="foot" id="foot"></footer>
+</div>
+<script>
+window.__BUILD__ = /*BUILD*/null;
+window.FW_CHROME = { fullWidth: true, hideHostClose: false,
+  initOptions(o) { if (this.hideHostClose) o.hideCloseButton = true; return o; },
+  apply(ext) { const d = document.documentElement; d.classList.add('fw-embedded');
+    if (this.hideHostClose) d.classList.add('fw-own-close');
+    if (this.fullWidth && ext && typeof ext.updateViewport === 'function')
+      try { ext.updateViewport({ width: '100vw' }); } catch (e) {} } };
+</script>
+<script>/*DEMO*/</script>
+<script>/*APP*/</script>
+</body></html>

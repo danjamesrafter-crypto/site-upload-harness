@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Site Upload</title>
+<!-- Stable entry point. The Flywheel registration points here (?v=stable) and never changes; each load fetches the newest
+     app.html with the cache bypassed, so a release is just a new app.html on main. -->
+</head><body style="margin:0;background:#000104">
+<script>
+(function () {
+  var u = "app.html?t=" + Date.now() + location.search.replace(/^\?/, "&");
+  fetch(u, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
+    .then(function (h) { document.open(); document.write(h); document.close(); })
+    .catch(function (e) { document.body.innerHTML = '<p style="color:#ccc;font:14px system-ui,sans-serif;padding:24px">Site Upload could not load (' + String(e && e.message || e).replace(/</g, "&lt;") + '). Reload to try again.</p>'; });
+})();
+</script>
+</body></html>

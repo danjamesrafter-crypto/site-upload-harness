@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="en" class="vision-dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Site Upload</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Flywheel-Vision-Icons";src:url(data:font/woff2;base64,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) format("woff2");font-weight:normal;font-style:normal;font-display:block}
+.vi{font-family:"Flywheel-Vision-Icons"!important;speak:never;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;letter-spacing:0;display:inline-block;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;flex:none}
+.vi-done-check::before{content:"\e91e"}.vi-close::before{content:"\e91c"}.vi-close-circled::before{content:"\e91b"}.vi-warning::before{content:"\e946"}.vi-warning-circle::before{content:"\e945"}.vi-question-circle::before{content:"\e921"}.vi-minus::before{content:"\e992"}.vi-search::before{content:"\e937"}.vi-open::before{content:"\e933"}.vi-show-visible::before{content:"\e93e"}.vi-visible-eye-hidden::before{content:"\e9af"}.vi-star-ai-artificial-intelligence::before{content:"\e975"}.vi-full-screen-zoom::before{content:"\e986"}.vi-chevron-back::before{content:"\e955"}.vi-chevron-forward::before{content:"\e957"}.vi-chevron-down::before{content:"\e956"}.vi-arrow-back-collapse::before{content:"\e96e"}.vi-arrow-forward-collapse::before{content:"\e96f"}.vi-add-new-create::before{content:"\e969"}.vi-rotate-refresh::before{content:"\e95a"}.vi-moon-night-mode::before{content:"\ea58"}.vi-information-circle::before{content:"\e92a"}.vi-done-check-tracked::before{content:"\e9cd"}.vi-label-tag::before{content:"\e92d"}.vi-message-chat-question-support::before{content:"\e990"}.vi-copy-item::before{content:"\e91d"}.vi-download::before{content:"\e920"}.vi-circle::before{content:"\e9c9"}.vi-clock-loading::before{content:"\e91a"}.vi-user::before{content:"\e944"}.vi-send-message-share::before{content:"\e9f9"}.vi-calendar-schedule::before{content:"\e97d"}.vi-radiology-scan::before{content:"\e978"}.vi-checklist::before{content:"\e918"}.vi-reader-studies::before{content:"\ea1a"}.vi-settings-gear::before{content:"\e93b"}.vi-form-metadata-element::before{content:"\e985"}.vi-server-checkmark::before{content:"\e90f"}
+/* =====================================================================
+   Subject View harness · Flywheel Vision Design System skin (0.6.0)
+   Tokens copied verbatim from vision-react lib/colors.css (via the Vision DS artifact).
+   Component specs: Button, IconButton, Tag, Chip, Badge, Tabs, Table, PanelLayout,
+   Popover, Tooltip, Snackbar, AlertPanel, TextInput, Navbar, Avatar, Ghost, ScrollLayout.
+   Dark is the default (.vision-dark); light (.vision-light) is the same tokens swapped.
+   ===================================================================== */
+:root,.vision-light{
+  --card-background:rgba(255,255,255,1);--card-header:rgba(249,249,249,1);--page-light:rgba(255,255,255,1);--page-shaded:rgba(241,243,244,1);--sidebar-base:rgba(10,25,54,1);
+  --primary-base:rgba(27,104,250,1);--primary-medium:rgba(22,83,200,1);--primary-dark:rgba(16,62,150,1);--primary-light:rgba(232,240,255,1);--primary-hover:rgba(27,105,250,.05);--primary-focus:rgba(27,105,250,.10);--primary-border:rgba(27,105,250,.4);
+  --secondary-base:rgba(176,128,252,1);--secondary-medium:rgba(141,102,202,1);--secondary-dark:rgba(106,77,151,1);--secondary-light:rgba(247,242,255,1);--secondary-hover:rgba(176,129,252,.05);--secondary-focus:rgba(176,129,252,.10);--secondary-border:rgba(176,129,252,.4);
+  --slate-base:rgba(116,130,149,1);--slate-medium:rgba(93,104,119,1);--slate-dark:rgba(70,78,89,1);--slate-light:rgba(241,243,244,1);--slate-hover:rgba(116,130,149,.05);--slate-focus:rgba(116,130,149,.10);--slate-border:rgba(116,130,149,.4);
+  --green-base:rgba(20,174,92,1);--green-medium:rgba(12,146,75,1);--green-dark:rgba(7,109,55,1);--green-light:rgba(233,249,239,1);--green-hover:rgba(20,174,92,.05);--green-focus:rgba(20,174,92,.10);--green-border:rgba(20,174,92,.4);
+  --orange-base:rgba(196,126,9,1);--orange-medium:rgba(172,111,8,1);--orange-dark:rgba(147,95,7,1);--orange-light:rgba(254,245,231,1);--orange-hover:rgba(245,158,11,.05);--orange-focus:rgba(245,158,11,.10);--orange-border:rgba(245,158,11,.4);
+  --red-base:rgba(215,61,61,1);--red-medium:rgba(167,48,48,1);--red-dark:rgba(120,34,34,1);--red-light:rgba(253,236,236,1);--red-hover:rgba(240,67,67,.05);--red-focus:rgba(240,67,67,.10);--red-border:rgba(240,67,67,.4);
+  --separations-base:rgba(227,230,234,1);--separations-border:rgba(230,230,234,1);--separations-divider:rgba(0,0,0,.15);--separations-input:rgba(0,0,0,.25);--separations-overlay:rgba(0,0,0,.25);
+  --typography-base:rgba(0,0,0,1);--typography-contrast:rgba(255,255,255,1);--typography-muted:rgba(93,104,119,1);--typography-light:rgba(137,150,169,1);--typography-disabled:rgba(196,196,196,1);
+  --shadow-base:rgba(0,0,0,.102);--shadow-light:rgba(0,0,0,.051);--shadow-medium-c:rgba(0,0,0,.078);
+  --viewport:#000;
+}
+.vision-dark{
+  color-scheme:dark;
+  --card-background:rgba(3,14,35,1);--card-header:rgba(10,26,54,1);--page-light:rgba(0,1,2,1);--page-shaded:rgba(0,1,4,1);--sidebar-base:rgba(10,25,54,1);
+  --primary-base:rgba(118,164,252,1);--primary-medium:rgba(91,131,206,1);--primary-dark:rgba(68,102,164,1);--primary-light:rgba(232,240,255,1);--primary-hover:rgba(118,164,252,.15);--primary-focus:rgba(118,164,252,.25);--primary-border:rgba(118,164,252,.50);
+  --secondary-base:rgba(208,179,253,1);--secondary-medium:rgba(184,141,252,1);--secondary-dark:rgba(158,115,227,1);--secondary-light:rgba(247,242,255,1);--secondary-hover:rgba(208,179,253,.15);--secondary-focus:rgba(208,179,253,.25);--secondary-border:rgba(208,179,253,.50);
+  --slate-base:rgba(199,205,213,1);--slate-medium:rgba(172,180,191,1);--slate-dark:rgba(116,130,149,1);--slate-light:rgba(241,243,244,1);--slate-hover:rgba(199,205,213,.15);--slate-focus:rgba(199,205,213,.25);--slate-border:rgba(199,205,213,.50);
+  --green-base:rgba(122,220,158,1);--green-medium:rgba(78,209,126,1);--green-dark:rgba(34,197,94,1);--green-light:rgba(233,249,239,1);--green-hover:rgba(122,220,158,.15);--green-focus:rgba(122,220,158,.25);--green-border:rgba(122,220,158,.50);
+  --orange-base:rgba(249,197,109,1);--orange-medium:rgba(247,177,60,1);--orange-dark:rgba(245,158,11,1);--orange-light:rgba(254,245,231,1);--orange-hover:rgba(249,197,109,.15);--orange-focus:rgba(249,197,109,.25);--orange-border:rgba(249,197,109,.50);
+  --red-base:rgba(241,87,87,1);--red-medium:rgba(239,68,68,1);--red-dark:rgba(191,54,54,1);--red-light:rgba(253,236,236,1);--red-hover:rgba(245,143,143,.15);--red-focus:rgba(245,143,143,.25);--red-border:rgba(245,143,143,.50);
+  --separations-base:rgba(30,49,84,1);--separations-border:rgba(64,94,151,1);--separations-divider:rgba(255,255,255,.2);--separations-input:rgba(255,255,255,.35);--separations-overlay:rgba(0,0,0,.35);
+  --typography-base:rgba(255,255,255,1);--typography-contrast:rgba(3,10,25,1);--typography-muted:rgba(202,215,231,1);--typography-light:rgba(133,149,171,1);--typography-disabled:rgba(78,86,101,1);
+  --shadow-base:rgba(0,0,0,.10);--shadow-light:rgba(0,0,0,.50);--shadow-medium-c:rgba(0,0,0,.08);
+}</style>
+<style>/* Site Upload harness · layout and components on Vision tokens (vision.css) */
+:root{--fw-host-close:0px}
+.fw-embedded:not(.fw-own-close){--fw-host-close:48px}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--page-shaded);color:var(--typography-base);font:14px/1.45 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:var(--primary-base)}
+.app{display:grid;grid-template-rows:52px 1fr auto;height:100vh}
+.top{display:flex;align-items:center;gap:10px;padding:0 calc(16px + var(--fw-host-close)) 0 14px;background:var(--card-header);border-bottom:1px solid var(--separations-base)}
+.top .mk{display:grid;place-items:center;width:30px;height:30px}
+.top h1{font-size:15px;font-weight:600;margin:0;white-space:nowrap}
+.top .sp{flex:1}
+.sel{height:32px;border:1px solid var(--separations-input);border-radius:6px;background:var(--card-background);padding:0 28px 0 10px;max-width:260px}
+.tag{display:inline-flex;align-items:center;gap:4px;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;border:1px solid transparent}
+.tag.live{background:var(--green-focus);color:var(--green-base);border-color:var(--green-border)}
+.tag.demo{background:var(--orange-focus);color:var(--orange-base);border-color:var(--orange-border)}
+.tag.p{background:var(--primary-focus);color:var(--primary-base)}
+.tag.o{background:var(--orange-focus);color:var(--orange-base)}
+.tag.r{background:var(--red-focus);color:var(--red-base)}
+.tag.g{background:var(--green-focus);color:var(--green-base)}
+.tag.s{background:var(--slate-focus);color:var(--typography-muted)}
+.ib{width:34px;height:34px;border-radius:6px;border:0;background:transparent;display:grid;place-items:center;cursor:pointer;color:var(--typography-muted);font-size:18px}
+.ib:hover,.ib[aria-pressed=true]{background:var(--primary-focus);color:var(--primary-base)}
+.ib:focus-visible,.btn:focus-visible,.tab:focus-visible,.sel:focus-visible,.opt:focus-visible{outline:2px solid var(--primary-base);outline-offset:2px}
+.body{display:grid;grid-template-columns:minmax(0,1fr) auto;overflow:hidden}
+.main{overflow:auto;padding:24px 16px 40px}
+.col{max-width:860px;margin:0 auto}
+.side{width:360px;border-left:1px solid var(--separations-base);background:var(--card-background);overflow:auto;display:none}
+.side.on{display:block}
+.side header{display:flex;align-items:center;justify-content:space-between;padding:10px calc(10px + var(--fw-host-close)) 10px 16px;border-bottom:1px solid var(--separations-base);position:sticky;top:0;background:var(--card-background)}
+.side header b{font-size:15px}
+.side section{padding:12px 16px;border-top:1px solid var(--separations-divider)}
+.side section:first-of-type{border-top:0}
+.side h4{margin:0 0 6px;font-size:12px;color:var(--typography-muted);font-weight:600}
+.side p,.side li{font-size:13px;margin:0 0 6px}
+.side ul{padding-left:18px;margin:0}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}
+.card{background:var(--card-background);border:1px solid var(--separations-base);border-radius:8px;padding:18px 20px;margin-bottom:16px}
+.card h2{font-size:17px;margin:0 0 2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sub{color:var(--typography-muted);font-size:12.5px;margin:0 0 14px}
+.tabs{display:flex;gap:18px;border-bottom:1px solid var(--separations-base);margin:0 0 12px;flex-wrap:wrap}
+.tab{background:none;border:0;padding:8px 0;cursor:pointer;color:var(--typography-muted);border-bottom:2px solid transparent;font-size:13px}
+.tab[aria-selected=true]{color:var(--primary-base);border-color:var(--primary-base);font-weight:600}
+.q{display:grid;grid-template-columns:6px minmax(0,1fr) auto;gap:12px;align-items:center;border:1px solid var(--separations-base);border-radius:6px;padding:11px 14px;margin-bottom:8px;background:var(--card-background)}
+.q>i{width:6px;align-self:stretch;border-radius:3px;background:var(--slate-base)}
+.q>i.o{background:var(--orange-base)}.q>i.r{background:var(--red-base)}.q>i.g{background:var(--green-base)}
+.q h4{margin:0;font-size:14px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.q p{margin:3px 0 0;color:var(--typography-muted);font-size:12.5px}
+.q .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.btn{height:34px;border-radius:6px;border:1px solid transparent;padding:0 14px;font-weight:600;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.btn.pri{background:var(--primary-base);color:var(--typography-contrast)}
+.btn.pri:hover{background:var(--primary-medium)}
+.btn.sec{background:transparent;border-color:var(--separations-input);color:var(--primary-base)}
+.btn.sec:hover{background:var(--primary-hover)}
+.btn.txt{background:none;color:var(--primary-base);padding:0 6px}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.empty{padding:22px;text-align:center;color:var(--typography-muted);border:1px dashed var(--separations-input);border-radius:6px}
+.or{display:flex;align-items:center;gap:10px;color:var(--typography-muted);font-size:12px;margin:6px 0 16px}
+.or:before,.or:after{content:"";flex:1;height:1px;background:var(--separations-base)}
+.step{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;padding-bottom:16px;position:relative}
+.step:not(:last-child):before{content:"";position:absolute;left:12px;top:28px;bottom:2px;width:2px;background:var(--separations-base)}
+.step.done:before,.step.cur:before{background:var(--primary-base)}
+.n{width:26px;height:26px;border-radius:50%;background:var(--separations-base);color:var(--typography-muted);font-size:12px;font-weight:700;display:grid;place-items:center}
+.step.cur .n,.step.done .n{background:var(--primary-base);color:var(--typography-contrast)}
+.step h3{margin:2px 0 0;font-size:14px}
+.step small{color:var(--typography-muted);font-size:12px;display:block}
+.f{display:grid;gap:12px;margin-top:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.fld label{display:block;font-weight:600;font-size:13px;margin-bottom:5px}
+.fld .sel,.fld input{width:100%;max-width:none;height:36px}
+input[type=text],textarea{border:1px solid var(--separations-input);border-radius:6px;background:var(--card-background);padding:7px 10px}
+textarea{width:100%;min-height:64px;resize:vertical}
+.hint{font-size:12px;color:var(--typography-muted);margin-top:5px}
+.hint.w{color:var(--orange-base)}.hint.e{color:var(--red-base)}
+.alert{border:1px solid;border-radius:6px;padding:11px 14px;margin:10px 0;font-size:13px}
+.alert h4{margin:0 0 3px;font-size:14px}
+.alert p{margin:0}
+.alert.qy{border-color:var(--orange-border);background:var(--orange-focus)}
+.alert.qy h4{color:var(--orange-base)}
+.alert.info{border-color:var(--primary-border);background:var(--primary-focus);color:var(--primary-base)}
+.alert.err{border-color:var(--red-border);background:var(--red-focus)}
+.alert.err h4{color:var(--red-base)}
+.alert .th{margin-top:8px;border-top:1px solid var(--orange-border);padding-top:8px;font-size:12px;color:var(--typography-muted)}
+.drop{border:2px dashed var(--separations-input);border-radius:8px;padding:22px;text-align:center;margin-top:10px;transition:background .15s}
+.drop.over{background:var(--primary-focus);border-color:var(--primary-base)}
+.drop .vi{font-size:26px;color:var(--primary-base)}
+.drop b{display:block;margin:6px 0 2px;font-size:15px}
+.ser{text-align:left;margin-top:12px;border-top:1px solid var(--separations-base)}
+.ser .r{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;padding:8px 0;border-bottom:1px solid var(--separations-base);align-items:start}
+.ser .r b{margin:0;font-size:13px;display:inline}
+.ser .chk{font-size:12px;margin-top:2px}
+.ok{color:var(--green-base)}.wn{color:var(--orange-base)}.bd{color:var(--red-base)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap}
+.bar{height:6px;border-radius:3px;background:var(--separations-base);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--primary-base);transition:width .2s}
+.thread{margin:10px 0;padding:0;list-style:none}
+.thread li{border-left:3px solid var(--separations-base);padding:4px 10px;margin-bottom:8px;font-size:13px}
+.thread li.site{border-color:var(--primary-base)}
+.thread small{color:var(--typography-muted);display:block;font-size:11.5px}
+.picker{position:relative}
+.menu{position:absolute;z-index:5;left:0;right:0;top:calc(100% + 4px);background:var(--card-background);border:1px solid var(--separations-base);border-radius:6px;box-shadow:0 6px 20px var(--shadow-light);max-height:280px;overflow:auto;padding:4px}
+.opt{display:flex;justify-content:space-between;gap:8px;width:100%;border:0;background:none;text-align:left;padding:7px 8px;border-radius:4px;cursor:pointer;font-size:13px}
+.opt:hover{background:var(--primary-hover)}
+.opt.add{color:var(--primary-base);font-weight:600;border-bottom:1px solid var(--separations-base);border-radius:0}
+.pbtn{width:100%;height:36px;border:1px solid var(--separations-input);border-radius:6px;background:var(--card-background);display:flex;align-items:center;justify-content:space-between;padding:0 10px;cursor:pointer;text-align:left}
+.pbtn em{font-style:normal;color:var(--typography-light)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--sidebar-base);color:#fff;padding:9px 16px;border-radius:6px;font-size:13px;box-shadow:0 6px 20px rgba(0,0,0,.4);z-index:20}
+.foot{font-size:11.5px;color:var(--typography-light);padding:6px 16px;border-top:1px solid var(--separations-base);background:var(--card-header);display:flex;gap:12px;flex-wrap:wrap}
+.dlg{position:fixed;inset:0;background:var(--separations-overlay);display:grid;place-items:center;z-index:10;padding:16px}
+.dlg>div{background:var(--card-background);border-radius:8px;border:1px solid var(--separations-base);width:min(560px,100%);max-height:90vh;overflow:auto;padding:18px 20px}
+.dlg h3{margin:0 0 4px;font-size:16px}
+.diag td{font-size:11.5px;padding:3px 4px;border-bottom:1px solid var(--separations-base);vertical-align:top}
+.receipt{text-align:center;padding:10px 0}
+.receipt .vi{font-size:36px;color:var(--green-base)}
+@media(max-width:700px){.side{position:fixed;inset:52px 0 0 auto;width:min(360px,100%);z-index:8}.q{grid-template-columns:6px minmax(0,1fr)}.q .acts{grid-column:2;justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script src="https://cdn.flywheel.io/sdk/extension/flywheel-extension-0.14.9.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dicom-parser@1.8.21/dist/dicomParser.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+</head><body>
+<div class="app">
+  <header class="top">
+    <span class="mk"><svg width="18" height="25" aria-hidden="true" focusable="false" viewBox="0 0.96 32.99 46.56" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="su-mk-g" x1="-7.4693" y1="57.9118" x2="30.0091" y2="-3.85681" gradientUnits="userSpaceOnUse"><stop stop-color="#093AF6"/><stop offset="0.5" stop-color="#1B68FA"/><stop offset="0.92" stop-color="#B080FC"/></linearGradient></defs><path fill="url(#su-mk-g)" d="M32.9225 1.91002C32.8498 1.72615 32.7415 1.55848 32.6038 1.41666C32.4661 1.27483 32.3017 1.16166 32.12 1.08365C31.9384 1.00564 31.7431 0.96434 31.5454 0.96213C31.3477 0.95992 31.1516 0.996841 30.9682 1.07077L0.94715 13.12C0.668216 13.2303 0.428831 13.4219 0.259971 13.6699C0.0911111 13.9178 0.000547914 14.2107 5.80593e-09 14.5107L5.80592e-09 23.7424C-1.68405e-05 23.9315 0.0366271 24.1188 0.107903 24.2939C0.257207 24.6632 0.546314 24.9586 0.912307 25.1157C1.2783 25.2729 1.69156 25.2792 2.06215 25.1332L32.0353 13.1439C32.3142 13.0335 32.5536 12.842 32.7224 12.594C32.8913 12.3461 32.9819 12.0532 32.9824 11.7532V2.46152C32.999 2.27553 32.9786 2.08809 32.9225 1.91002ZM26.772 18.599L0.94715 28.8618C0.668216 28.9722 0.428831 29.1638 0.259971 29.4117C0.0911111 29.6597 0.000547914 29.9526 5.80592e-09 30.2526V42.3257C0.00152663 42.6192 0.0885133 42.9059 0.25033 43.1508C0.412147 43.3956 0.641785 43.588 0.911182 43.7045L9.59139 47.3972C9.77652 47.4783 9.97676 47.5192 10.1789 47.5171C10.3767 47.5187 10.5728 47.4811 10.7561 47.4065C10.9393 47.3319 11.1059 47.2217 11.2463 47.0824C11.3868 46.9431 11.4982 46.7773 11.5743 46.5947C11.6504 46.4121 11.6895 46.2163 11.6895 46.0184V37.9856C11.6901 37.6857 11.7806 37.3927 11.9495 37.1448C12.1183 36.8968 12.3577 36.7053 12.6367 36.5949L27.863 30.6003C28.139 30.4827 28.3735 30.2851 28.5359 30.0329C28.6983 29.7806 28.7814 29.4855 28.7742 29.1855V20.0018C28.7742 19.8088 28.7376 19.6176 28.6663 19.4383C28.5194 19.0814 28.2404 18.7949 27.8875 18.6386C27.5346 18.4823 27.135 18.4681 26.772 18.599Z"/></svg></span><h1>Site Upload</h1>
+    <select id="proj" class="sel" aria-label="Site (project)"></select>
+    <span id="modeTag" class="tag demo">Demo</span>
+    <span class="sp"></span>
+    <button class="ib" data-a="side" data-s="diag" aria-label="Diagnostics" title="Diagnostics" aria-pressed="false"><span class="vi vi-settings-gear"></span></button>
+    <button class="ib" data-a="side" data-s="info" aria-label="Info" title="Info and About" aria-pressed="false"><span class="vi vi-information-circle"></span></button>
+  </header>
+  <div class="body"><main class="main" id="main"><div class="col"><div class="card"><p class="sub">Loading…</p></div></div></main><aside id="side" class="side"></aside></div>
+  <footer class="foot" id="foot"></footer>
+</div>
+<script>
+window.__BUILD__ = {"version": "0.1.0", "commit": "nogit-dirty", "built": "2026-12-16 20:42"};
+window.FW_CHROME = { fullWidth: true, hideHostClose: false,
+  initOptions(o) { if (this.hideHostClose) o.hideCloseButton = true; return o; },
+  apply(ext) { const d = document.documentElement; d.classList.add('fw-embedded');
+    if (this.hideHostClose) d.classList.add('fw-own-close');
+    if (this.fullWidth && ext && typeof ext.updateViewport === 'function')
+      try { ext.updateViewport({ width: '100vw' }); } catch (e) {} } };
+</script>
+<script>/* Site Upload harness · offline demo (opened with ?demo=1, #demo, or when no Flywheel host is found).
+   A fake Extension SDK that answers the same calls the live app makes, from made-up containers.
+   Subjects 2001-001..005 at "Site B"; nothing here is study data. */
+window.SU_DEMO = (function () {
+  const day = 864e5, now = Date.now(), ago = d => new Date(now - d * day).toISOString();
+  const id = (() => { let n = 0; return p => p + "-" + (++n).toString(16).padStart(6, "0"); })();
+  const C = {}; // id -> container
+  const put = (type, o) => (C[o._id] = Object.assign({ container_type: type, info: {}, files: [], tags: [], created: ago(30), modified: ago(1) }, o));
+  const grp = { _id: "validated-demo", label: "Validated Demo" };
+  const proj = put("project", { _id: id("prj"), label: "Site B", group: grp._id, parents: { group: grp._id },
+    info: { site_upload: { subject_pattern: "^\\d{4}-\\d{3}$", visits: ["Screening", "Baseline", "Week 6", "Follow Up"], guideline: { CT: { max_slice_mm: 2.5, note: "axial chest CT, apex to adrenals, 2.5 mm or thinner" } } } } });
+  put("project", { _id: id("prj"), label: "Site C", group: grp._id, parents: { group: grp._id }, info: {} });
+  const subj = {}, sess = {}, acq = {};
+  ["2001-001", "2001-002", "2001-003", "2001-004", "2001-005"].forEach((l, i) => {
+    const s = put("subject", { _id: id("sub"), label: l, code: l, project: proj._id, parents: { group: grp._id, project: proj._id } }); subj[l] = s;
+    const visits = i === 4 ? ["Screening", "Baseline"] : ["Screening", "Baseline", "Follow Up"];
+    visits.forEach((v, k) => {
+      const z = put("session", { _id: id("ses"), label: v, subject: { _id: s._id, label: l }, project: proj._id, timestamp: ago(60 - k * 25), parents: { group: grp._id, project: proj._id, subject: s._id } }); sess[l + "/" + v] = z;
+      const a = put("acquisition", { _id: id("acq"), label: "CT", session: z._id, parents: { group: grp._id, project: proj._id, subject: s._id, session: z._id },
+        files: [{ name: "CT_CHEST_AX.dicom.zip", type: "dicom", modality: "CT", size: 98e6, file_id: id("fil") }] }); acq[l + "/" + v] = a;
+    });
+  });
+  const msg = (by, kind, d, text, extra) => Object.assign({ by, kind, at: ago(d), text }, extra || {});
+  const Q = (home, rec) => { home.info.fw_queries = (home.info.fw_queries || []).concat([rec]); const s = C[home.parents.subject] || home; s.info.fw_query_index = (s.info.fw_query_index || []).concat([{ id: rec.id, status: rec.status, type: rec.type, at: rec.at, anchor: rec.anchor, home: { type: home.container_type, id: home._id } }]); };
+  const a3 = acq["2001-003/Baseline"];
+  Q(a3, { id: "Q-0142", from: "qa", type: "QA/QC Needed", status: "open", at: ago(9), anchor: { kind: "acquisition", id: a3._id, label: "CT", zid: a3.session, slabel: "Baseline" },
+    expect: "Axial chest CT, apex to adrenals, 2.5 mm or thinner",
+    msgs: [msg("qa", "raise", 9, "Incomplete coverage: the series stops above the lung bases. Please re-send the full chest CT from the scanner archive.")] });
+  Q(subj["2001-005"], { id: "Q-0151", from: "dm", type: "Missing Data", status: "open", at: ago(4), anchor: { kind: "visit", id: null, label: "Follow Up" },
+    msgs: [msg("dm", "raise", 4, "Follow Up CT was due 21 days ago and nothing has arrived. Upload it, or tell us why it was not done.")] });
+  const a2 = acq["2001-002/Screening"];
+  Q(a2, { id: "Q-0156", from: "dm", type: "Incorrect Value", status: "open", at: ago(2), anchor: { kind: "field", id: a2._id, label: "Contrast", zid: a2.session, slabel: "Screening" }, value: "Contrast: yes",
+    msgs: [msg("dm", "raise", 2, "The upload form says contrast, the DICOM header says no contrast. Which is right?")] });
+  const a1 = acq["2001-001/Follow Up"];
+  Q(a1, { id: "Q-0133", from: "qa", type: "QA/QC Needed", status: "answered", at: ago(12), anchor: { kind: "acquisition", id: a1._id, label: "CT", zid: a1.session, slabel: "Follow Up" },
+    msgs: [msg("qa", "raise", 12, "Name visible in the image on the dose report. Please re-send without the dose report series."), msg("site", "answer", 10, "Re-sent without the dose report.", { files: [{ name: "CT_CHEST_AX", count: 188 }] })] });
+  ["2001-001/Screening", "2001-002/Baseline", "2001-004/Baseline"].forEach((k, i) => {
+    const a = acq[k]; Q(a, { id: "Q-01" + (10 + i), from: i ? "dm" : "qa", type: i ? "Incorrect Value" : "QA/QC Needed", status: "closed", at: ago(40 - i * 5), anchor: { kind: "acquisition", id: a._id, label: "CT", zid: a.session, slabel: k.split("/")[1] },
+      closed_at: ago(30 - i * 5), closed_by: i ? "dm" : "qa", msgs: [msg(i ? "dm" : "qa", "raise", 40 - i * 5, i ? "Scan date is outside the visit window. Please confirm the date." : "Slice thickness is 5 mm; the guideline asks for 2.5 mm or less."), msg("site", "answer", 36 - i * 5, i ? "Date confirmed; the visit was rescheduled." : "Re-sent the thin-slice reconstruction."), msg(i ? "dm" : "qa", "close", 30 - i * 5, "Thanks, resolved.")] });
+  });
+  const kids = (type, key, pid) => Object.values(C).filter(o => o.container_type === type && (o.parents || {})[key] === pid);
+  const copy = o => JSON.parse(JSON.stringify(o));
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  const ext = {
+    demo: true, user: { _id: "site.coordinator@example.org", firstname: "Sam", lastname: "Rivera" }, params: {}, container: { _id: proj._id, container_type: "project" },
+    async apiRequest(method, path, params, body) {
+      await wait(120);
+      let m;
+      if (method === "GET" && path === "/api/users/self") return copy({ _id: this.user._id, firstname: "Sam", lastname: "Rivera", roles: [] });
+      if (method === "GET" && path === "/api/projects") return copy(Object.values(C).filter(o => o.container_type === "project"));
+      if (method === "GET" && (m = path.match(/^\/api\/groups\/([^/]+)$/))) return copy(grp);
+      if (method === "GET" && (m = path.match(/^\/api\/projects\/([^/]+)\/subjects$/))) return copy(kids("subject", "project", m[1]));
+      if (method === "GET" && (m = path.match(/^\/api\/subjects\/([^/]+)\/sessions$/))) return copy(kids("session", "subject", m[1]));
+      if (method === "GET" && (m = path.match(/^\/api\/sessions\/([^/]+)\/acquisitions$/))) return copy(kids("acquisition", "session", m[1]));
+      if (method === "GET" && (m = path.match(/^\/api\/(projects|subjects|sessions|acquisitions)\/([^/]+)$/))) { if (!C[m[2]]) throw Object.assign(new Error("Not found"), { status: 404 }); return copy(C[m[2]]); }
+      if (method === "POST" && path === "/api/subjects") { const p = C[body.project]; return { _id: put("subject", { _id: id("sub"), label: body.label, code: body.code || body.label, project: p._id, parents: { group: grp._id, project: p._id } })._id }; }
+      if (method === "POST" && path === "/api/sessions") { const s = C[body.subject._id]; return { _id: put("session", { _id: id("ses"), label: body.label, subject: { _id: s._id, label: s.label }, project: s.parents.project, parents: { group: grp._id, project: s.parents.project, subject: s._id } })._id }; }
+      if (method === "POST" && path === "/api/acquisitions") { const z = C[body.session]; return { _id: put("acquisition", { _id: id("acq"), label: body.label, session: z._id, parents: Object.assign({}, z.parents, { session: z._id }) })._id }; }
+      throw Object.assign(new Error("Demo has no answer for " + method + " " + path), { status: 501 });
+    },
+    async updateContainerInfo(c, upd) { await wait(150); const o = C[c._id]; if (!o) throw new Error("Not found"); Object.assign(o.info, copy(upd.set || {})); (upd.delete || []).forEach(k => delete o.info[k]); },
+    uploadFile(c, file, opts) {
+      return { subscribe(h) { const total = file.size || 1e6; let loaded = 0; const t = setInterval(() => { loaded = Math.min(total, loaded + total / 6); h.next && h.next({ type: "progress", loaded, total });
+        if (loaded >= total) { clearInterval(t); const o = C[c._id]; const f = { name: (opts && opts.filename) || file.name, size: total, file_id: id("fil") }; o.files.push(f); h.next && h.next({ type: "response", file: f }); h.complete && h.complete(); } }, 160); return { unsubscribe() { clearInterval(t); } }; } };
+    },
+    updateViewport() {}
+  };
+  /* Sample series for the drop zone, so the checks can be shown without real files. */
+  const samples = () => [
+    { key: "1.2.826.0.1.3680043.2.1125.1", files: Array.from({ length: 214 }, (_, i) => ({ name: "IM" + String(i + 1).padStart(4, "0") + ".dcm", size: 520e3 })),
+      meta: { PatientID: "2001-003", PatientName: "", PatientBirthDate: "", StudyDate: "20261124", Modality: "CT", SeriesDescription: "CT CHEST AX 2.0mm", SliceThickness: "2.0", BurnedInAnnotation: "NO", ImageType: "ORIGINAL\\PRIMARY\\AXIAL", BodyPartExamined: "CHEST", ContrastBolusAgent: "" } },
+    { key: "1.2.826.0.1.3680043.2.1125.2", files: [{ name: "SC0001.dcm", size: 900e3 }, { name: "SC0002.dcm", size: 900e3 }],
+      meta: { PatientID: "2001-003", PatientName: "", StudyDate: "20261124", Modality: "CT", SeriesDescription: "SCOUT", SliceThickness: "", BurnedInAnnotation: "NO", ImageType: "ORIGINAL\\PRIMARY\\LOCALIZER" } },
+    { key: "1.2.826.0.1.3680043.2.1125.3", files: [{ name: "DOSE0001.dcm", size: 300e3 }],
+      meta: { PatientID: "2001-003", PatientName: "RIVERA^A", StudyDate: "20261124", Modality: "SC", SeriesDescription: "DOSE REPORT", SliceThickness: "", BurnedInAnnotation: "YES", ImageType: "DERIVED\\SECONDARY" } }
+  ];
+  return { ext, samples };
+})();
+</script>
+<script>/* Site Upload harness: a site's open queries, answered by uploading.
+   Extension app (Flywheel Extension SDK 0.14.9). Queries use the record shared with Reader Shell 0.11.0,
+   Task Admin and Subject View 0.19.0: info.fw_queries on the container a query is about, plus the subject's
+   info.fw_query_index. This app reads them, answers them (by upload, reply, or "can't provide") and never closes them. */
+{
+const BUILD = window.__BUILD__ || { version: "dev", commit: "nogit", built: "" };
+const APP = "site-upload";
+const QKEY = "fw_queries", QIDX = "fw_query_index";
+const ROLE = { dm: "Data manager", site: "Site", study: "Study team", qa: "Imaging core", reader: "Reader" };
+const $ = s => document.querySelector(s);
+const esc = v => String(v == null ? "" : v).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const days = iso => Math.max(0, Math.floor((Date.now() - new Date(iso).getTime()) / 864e5));
+const ageCls = d => d >= 7 ? "r" : d >= 3 ? "o" : "p";
+const fmtSize = b => b > 1e9 ? (b / 1e9).toFixed(1) + " GB" : b > 1e6 ? (b / 1e6).toFixed(0) + " MB" : Math.max(1, Math.round(b / 1e3)) + " KB";
+const S = { ext: null, live: false, me: null, projects: [], pid: null, project: null, subjects: [], sessions: {}, acqs: {}, queries: [], tab: "open",
+  loading: true, err: null, side: null, log: [], dlg: null, wiz: null, stale: false, lastLoad: 0 };
+
+/* ---------- API ---------- */
+async function api(method, path, params, body, opt) {
+  const t0 = performance.now(), row = { method, path, status: "…", ms: 0 };
+  S.log.unshift(row); if (S.log.length > 200) S.log.pop();
+  try {
+    const r = await S.ext.apiRequest(method, path, params || undefined, body);
+    row.status = 200; row.ms = Math.round(performance.now() - t0); row.sample = JSON.stringify(Array.isArray(r) ? r[0] : r || null).slice(0, 300);
+    return r && Array.isArray(r.results) ? r.results : r;
+  } catch (e) {
+    row.status = (e && (e.status || e.statusCode)) || "error"; row.ms = Math.round(performance.now() - t0); row.sample = String((e && e.message) || e);
+    if (opt && opt.soft) return null; throw e;
+  } finally { if (S.side === "diag") renderSide(); }
+}
+async function sdkCall(label, fn) {
+  const t0 = performance.now(), row = { method: "SDK", path: label, status: "…", ms: 0 }; S.log.unshift(row);
+  try { const r = await fn(); row.status = "ok"; return r; } catch (e) { row.status = "error"; row.sample = String((e && e.message) || e); throw e; }
+  finally { row.ms = Math.round(performance.now() - t0); if (S.side === "diag") renderSide(); }
+}
+async function pool(items, n, fn) { const out = new Array(items.length); let i = 0; await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => { while (i < items.length) { const k = i++; out[k] = await fn(items[k], k); } })); return out; }
+const path = h => ({ subject: "/api/subjects/", session: "/api/sessions/", acquisition: "/api/acquisitions/" }[h.type] || "/api/subjects/") + h.id;
+const hk = h => h.type + ":" + h.id;
+
+/* ---------- Load a site (project) and its queries ---------- */
+async function loadSite(pid, quiet) {
+  if (!quiet) { S.loading = true; S.err = null; render(); }
+  try {
+    const p = await api("GET", "/api/projects/" + pid);
+    const subs = (await api("GET", `/api/projects/${pid}/subjects`, { limit: 1000 })) || [];
+    subs.sort((a, b) => String(a.label).localeCompare(String(b.label)));
+    const full = await pool(subs.slice(0, 400), 6, s => api("GET", "/api/subjects/" + s._id, null, null, { soft: true }));
+    const qs = [], homes = {};
+    full.forEach((o, i) => {
+      const s = o || subs[i], info = (s && s.info) || {};
+      (info[QKEY] || []).forEach(r => r && r.id && qs.push(norm(r, { type: "subject", id: s._id }, s)));
+      (info[QIDX] || []).forEach(e => { if (e && e.home && e.home.type !== "subject") homes[hk(e.home)] = { home: e.home, s }; });
+    });
+    const hl = Object.values(homes);
+    const got = await pool(hl, 6, h => api("GET", path(h.home), null, null, { soft: true }));
+    hl.forEach((h, i) => { const o = got[i]; ((o && o.info && o.info[QKEY]) || []).forEach(r => r && r.id && qs.push(norm(r, h.home, h.s, o))); });
+    const before = new Map(S.queries.map(q => [q.id, q.status]));
+    S.project = p; S.pid = pid; S.subjects = subs; S.queries = qs.filter(q => q.from !== "reader");
+    S.cfg = Object.assign({ subject_pattern: "", visits: [], guideline: {} }, (p.info || {}).site_upload || {}, (S.ext.params || {}).site_upload || {});
+    if (quiet && before.size) S.queries.forEach(q => { const b = before.get(q.id); if (b && b !== q.status) toast(`${q.id} is now ${q.status}`); else if (!b) toast(`New query ${q.id}`); });
+    S.loading = false; S.stale = false; S.lastLoad = Date.now();
+  } catch (e) {
+    S.loading = false; if (S.queries.length && quiet) S.stale = true; else S.err = "Couldn't load this site: " + ((e && e.message) || e);
+  }
+  render();
+}
+function norm(r, home, s, homeObj) {
+  const a = r.anchor || {};
+  return { id: r.id, status: r.status || "open", type: r.type || "Other", from: r.from || "dm", at: r.at || (r.msgs && r.msgs[0] && r.msgs[0].at) || new Date().toISOString(),
+    anchor: a, expect: r.expect || "", value: r.value, msgs: r.msgs || [], home, sid: s._id, subject: s.label,
+    visit: a.slabel || (home.type === "session" && homeObj ? homeObj.label : a.kind === "visit" ? a.label : ""), raw: r };
+}
+async function sessionsOf(sid) { if (!S.sessions[sid]) S.sessions[sid] = ((await api("GET", `/api/subjects/${sid}/sessions`)) || []).sort((a, b) => String(a.timestamp || a.created).localeCompare(String(b.timestamp || b.created))); return S.sessions[sid]; }
+async function acqsOf(zid) { if (!S.acqs[zid]) S.acqs[zid] = (await api("GET", `/api/sessions/${zid}/acquisitions`)) || []; return S.acqs[zid]; }
+
+/* ---------- Write an answer into the shared record ---------- */
+async function answer(q, text, extra) {
+  const fresh = await api("GET", path(q.home));
+  const info = fresh.info || {}, list = (info[QKEY] || []).filter(r => r && r.id);
+  if (!list.some(r => r.id === q.id)) throw new Error("the query is no longer on that container");
+  const m = Object.assign({ by: "site", kind: "answer", at: new Date().toISOString(), user: S.me && S.me._id, text: text || "" }, extra || {});
+  const next = list.map(r => r.id !== q.id ? r : Object.assign({}, r, { status: "answered", msgs: (r.msgs || []).concat([m]) }));
+  const set = { [QKEY]: next };
+  const idxRow = r => ({ id: r.id, status: r.status, type: r.type, at: r.at, anchor: r.anchor, home: q.home });
+  if (q.home.type === "subject") set[QIDX] = (info[QIDX] || []).map(e => e.id === q.id ? Object.assign({}, e, { status: "answered" }) : e);
+  await sdkCall(`updateContainerInfo ${q.home.type} · answer ${q.id}`, () => S.ext.updateContainerInfo({ _id: q.home.id, container_type: q.home.type, info, label: "" }, { set }));
+  if (q.home.type !== "subject") {
+    const s = await api("GET", "/api/subjects/" + q.sid, null, null, { soft: true }), si = (s && s.info) || {};
+    const idx = (si[QIDX] || []).filter(e => !(e.home && hk(e.home) === hk(q.home))).concat(next.map(idxRow));
+    try { await sdkCall(`updateContainerInfo subject · query index`, () => S.ext.updateContainerInfo({ _id: q.sid, container_type: "subject", info: si, label: "" }, { set: { [QIDX]: idx } })); }
+    catch (e) { toast("Answer saved, but the subject's query list didn't update: " + ((e && e.message) || e)); }
+  }
+  q.status = "answered"; q.msgs = q.msgs.concat([m]);
+}
+
+/* ---------- DICOM reading and pre-upload checks ---------- */
+const TAGS = { PatientID: "x00100020", PatientName: "x00100010", PatientBirthDate: "x00100030", StudyDate: "x00080020", Modality: "x00080060", SeriesDescription: "x0008103e",
+  SliceThickness: "x00180050", BurnedInAnnotation: "x00280301", ImageType: "x00080008", SeriesInstanceUID: "x0020000e", BodyPartExamined: "x00180015", ContrastBolusAgent: "x00180010", InstitutionName: "x00080080" };
+async function readDicom(file) {
+  if (!window.dicomParser) return null;
+  try {
+    const buf = new Uint8Array(await file.slice(0, Math.min(file.size, 4 << 20)).arrayBuffer());
+    if (buf.length < 132 || String.fromCharCode(buf[128], buf[129], buf[130], buf[131]) !== "DICM") return null;
+    const ds = dicomParser.parseDicom(buf, { untilTag: "x7fe00010" }), m = {};
+    for (const k in TAGS) m[k] = (ds.string(TAGS[k]) || "").trim();
+    return m;
+  } catch (e) { return null; }
+}
+async function addFiles(fileList) {
+  const w = S.wiz; if (!w) return;
+  const files = Array.from(fileList).filter(f => !/^\./.test(f.name) && !/(^|\/)(DICOMDIR|\.DS_Store)$/i.test(f.name));
+  w.reading = { done: 0, total: files.length }; render();
+  const metas = await pool(files, 4, async f => { const m = await readDicom(f); w.reading.done++; if (w.reading.done % 20 === 0) render(); return m; });
+  files.forEach((f, i) => {
+    const m = metas[i], key = m ? (m.SeriesInstanceUID || "dicom-" + m.SeriesDescription) : "other";
+    let g = w.series.find(x => x.key === key);
+    if (!g) { g = { key, files: [], meta: m || null, other: !m }; w.series.push(g); }
+    g.files.push(f);
+  });
+  w.reading = null; w.series.forEach(checkSeries); render();
+}
+function checkSeries(g) {
+  const w = S.wiz, out = [], m = g.meta, gl = S.cfg.guideline || {};
+  if (g.other) { out.push(["wn", "Not DICOM. Uploaded as a separate file; check it holds no names or dates."]); g.checks = out; if (g.include == null) g.include = true; return; }
+  const subj = w.subjectLabel || "";
+  if (subj && m.PatientID && m.PatientID !== subj) out.push(["wn", `Patient ID in the header is "${m.PatientID}", not ${subj}. Check you picked the right subject.`]);
+  else if (subj && m.PatientID) out.push(["ok", "Patient ID matches the subject"]);
+  if (m.StudyDate) out.push(["ok", "Scan date " + m.StudyDate.replace(/(\d{4})(\d{2})(\d{2})/, "$1-$2-$3")]);
+  const g2 = gl[m.Modality];
+  if (g2 && g2.max_slice_mm && m.SliceThickness) out.push(+m.SliceThickness > g2.max_slice_mm ? ["bd", `Slice thickness ${m.SliceThickness} mm; the imaging guideline asks for ${g2.max_slice_mm} mm or thinner.`] : ["ok", `Slice thickness ${m.SliceThickness} mm meets the guideline`]);
+  const loc = /LOCALIZER/i.test(m.ImageType) || /scout|localizer|topogram/i.test(m.SeriesDescription);
+  if (loc) out.push(["wn", "Scout image. Not usually needed; left out unless you tick it."]);
+  const burned = /^YES$/i.test(m.BurnedInAnnotation) || /^(US|SC|XC|ES|OT|SR)$/.test(m.Modality) || /dose|report|screen/i.test(m.SeriesDescription);
+  if (burned) out.push(["bd", "May show a name or date in the image itself (burned-in text). Left out unless you tick it."]);
+  if (m.PatientName || m.PatientBirthDate || m.InstitutionName) out.push(["wn", "Header still has " + ["PatientName", "PatientBirthDate", "InstitutionName"].filter(k => m[k]).map(k => k.replace(/([a-z])([A-Z])/g, "$1 $2").toLowerCase()).join(", ") + ". Flywheel Upload removes these; this harness does not (see the note above)."]);
+  if (g.include == null) g.include = !loc && !burned;
+  g.checks = out;
+}
+
+/* ---------- Upload ---------- */
+const sanitize = s => String(s || "series").replace(/[^\w.\- ]+/g, "_").trim().slice(0, 80) || "series";
+async function zipSeries(g) {
+  if (!window.JSZip) throw new Error("the zip library didn't load");
+  const z = new JSZip(); g.files.forEach(f => z.file(f.name, f)); const blob = await z.generateAsync({ type: "blob", compression: "STORE" });
+  return new File([blob], sanitize(g.meta.SeriesDescription) + ".dicom.zip", { type: "application/zip" });
+}
+function uploadOne(acqId, file, onProg) {
+  return new Promise((res, rej) => {
+    const o = S.ext.uploadFile({ _id: acqId, container_type: "acquisition" }, file, { filename: file.name });
+    o.subscribe({ next: ev => { if (ev && ev.type === "progress" && ev.total) onProg(ev.loaded / ev.total); if (ev && ev.type === "response") onProg(1); }, error: rej, complete: res });
+  });
+}
+async function runUpload() {
+  const w = S.wiz, q = w.q;
+  const picked = w.series.filter(g => g.include);
+  w.stage = "upload"; w.prog = picked.map(g => ({ name: g.other ? g.files.map(f => f.name).join(", ") : g.meta.SeriesDescription || "Series", p: 0, state: "waiting" })); render();
+  try {
+    let sid = w.sid, zid = w.zid;
+    if (!sid) { const r = await api("POST", "/api/subjects", null, { project: S.pid, label: w.newSubject, code: w.newSubject }); sid = r._id || r; S.sessions = {}; }
+    if (!zid) { const r = await api("POST", "/api/sessions", null, { project: S.pid, subject: { _id: sid }, label: w.newSession }); zid = r._id || r; delete S.sessions[sid]; }
+    const made = [];
+    for (let i = 0; i < picked.length; i++) {
+      const g = picked[i], pr = w.prog[i]; pr.state = "creating"; render();
+      let aid = w.aid;
+      if (!aid) { const label = (g.other ? "Other files" : sanitize(g.meta.SeriesDescription)) + (q ? ` (re-send ${q.id})` : ""); const r = await api("POST", "/api/acquisitions", null, { session: zid, label }); aid = r._id || r; made.push({ id: aid, label }); }
+      const files = g.other ? g.files : S.ext.demo ? [new File([new Uint8Array(1)], sanitize(g.meta.SeriesDescription) + ".dicom.zip")] : [await zipSeries(g)];
+      pr.state = "uploading"; render();
+      for (let k = 0; k < files.length; k++) await uploadOne(aid, files[k], f => { pr.p = (k + f) / files.length; renderProg(); });
+      pr.p = 1; pr.state = "done"; render();
+    }
+    delete S.acqs[zid];
+    if (q) await answer(q, w.note, { files: picked.map(g => ({ name: g.other ? "Other files" : g.meta.SeriesDescription, count: g.files.length })), upload: { session: zid, acquisitions: made } });
+    w.stage = "done"; w.made = made; render();
+    loadSite(S.pid, true);
+  } catch (e) { w.stage = "error"; w.err = (e && e.message) || String(e); render(); }
+}
+
+/* ---------- Routes ---------- */
+function route() {
+  const h = location.hash.replace(/^#\/?/, ""), [p, qs] = h.split("?"), params = new URLSearchParams(qs || "");
+  return { page: p || "queue", q: params.get("q") };
+}
+function go(h) { location.hash = h; }
+async function startWizard(qid) {
+  const q = qid ? S.queries.find(x => x.id === qid) : null;
+  S.wiz = { q, series: [], note: "", ack: !S.live, stage: "pick", sid: q ? q.sid : null, subjectLabel: q ? q.subject : "", zid: null, aid: null, newSubject: "", newSession: "", menu: null };
+  if (q) {
+    const ses = await sessionsOf(q.sid), a = q.anchor || {};
+    const z = ses.find(s => s._id === (a.zid || (q.home.type === "session" ? q.home.id : null))) || ses.find(s => s.label === q.visit);
+    if (z) { S.wiz.zid = z._id; S.wiz.sessionLabel = z.label; } else if (q.visit) { S.wiz.newSession = q.visit; S.wiz.sessionLabel = q.visit; }
+  }
+  render();
+}
+
+/* ---------- Rendering ---------- */
+const typeTag = t => `<span class="tag ${t === "Missing Data" ? "o" : t === "QA/QC Needed" ? "r" : "p"}">${esc(t)}</span>`;
+function qTitle(q) { const a = q.anchor || {}; return [q.subject, q.visit, a.kind === "acquisition" || a.kind === "file" || a.kind === "field" ? a.label : ""].filter(Boolean).map(esc).join(" · "); }
+function qAction(q) { const a = q.anchor || {}; if (q.type === "Missing Data") return ["Upload", "pri"]; if (a.kind === "acquisition" || a.kind === "file" || q.type === "QA/QC Needed") return ["Re-upload", "pri"]; return ["Reply", "sec"]; }
+function renderQueue() {
+  if (S.loading) return `<div class="card"><p class="sub">Loading ${esc(S.project ? S.project.label : "your site")}…</p></div>`;
+  if (S.err) return `<div class="alert err"><h4>Couldn't load</h4><p>${esc(S.err)}</p><div class="row"><button class="btn sec" data-a="reload">Try Again</button></div></div>`;
+  const by = st => S.queries.filter(q => q.status === st).sort((a, b) => a.at.localeCompare(b.at));
+  const open = by("open"), ans = by("answered"), closed = by("closed").reverse();
+  const list = { open, answered: ans, closed }[S.tab];
+  const rows = list.map(q => {
+    const d = days(q.at), [lbl, kind] = qAction(q), last = q.msgs[q.msgs.length - 1] || {};
+    return `<div class="q"><i class="${q.status === "closed" ? "g" : q.status === "answered" ? "" : ageCls(d) === "p" ? "" : ageCls(d)}"></i><div><h4>${qTitle(q)} ${typeTag(q.type)} <span class="tag ${q.status === "open" ? ageCls(d) : "s"}">${q.status === "open" ? d + (d === 1 ? " day" : " days") : esc(q.status)}</span> <span class="mono" style="color:var(--typography-light)">${esc(q.id)}</span></h4>
+      <p>${esc((q.msgs[0] || {}).text || "")} · From ${esc(ROLE[q.from] || q.from)}</p>${q.status === "answered" ? `<p>Your answer, ${days(last.at)} d ago: ${esc(last.text || (last.files ? "files sent" : ""))}. Waiting for ${esc(ROLE[q.from] || "the reviewer")} to check it.</p>` : ""}</div>
+      <div class="acts">${q.status === "open" ? `${lbl !== "Reply" ? `<button class="btn ${kind}" data-a="wiz" data-q="${esc(q.id)}">${lbl}</button>` : ""}<button class="btn ${lbl === "Reply" ? "pri" : "sec"}" data-a="reply" data-q="${esc(q.id)}">Reply</button>` : `<button class="btn sec" data-a="reply" data-q="${esc(q.id)}">View</button>`}</div></div>`;
+  }).join("");
+  const site = S.project ? S.project.label : "your site";
+  return `<div class="card"><h2>Waiting on ${esc(site)} ${open.length ? `<span class="tag o">${open.length} open</span>` : `<span class="tag g">All clear</span>`} ${S.stale ? `<span class="tag r">Not updated: last refresh failed</span>` : ""}</h2>
+    <p class="sub">Queries from the imaging core and data management. Most are answered by sending the scans again. Oldest first.</p>
+    <div class="tabs" role="tablist">${[["open", "Open", open.length], ["answered", "Answered, waiting for review", ans.length], ["closed", "Closed", closed.length]].map(([k, l, n]) => `<button class="tab" role="tab" aria-selected="${S.tab === k}" data-a="tab" data-t="${k}">${l} (${n})</button>`).join("")}</div>
+    ${rows || `<div class="empty">${S.tab === "open" ? "Nothing is waiting on your site." : "None yet."}</div>`}</div>
+    <div class="or">or start a new upload</div>
+    <div class="card"><div class="step"><div class="n">1</div><div><h3>New Upload</h3><small>Pick a subject and visit, then add files. Checks run on your files before anything is sent.</small><div class="row" style="justify-content:flex-start"><button class="btn pri" data-a="wiz">Start Upload</button><a class="btn txt" href="${esc(uploaderUrl())}" target="_blank" rel="noopener noreferrer">Open Flywheel Upload instead</a></div></div></div></div>`;
+}
+function uploaderUrl() { let o = ""; try { o = document.referrer ? new URL(document.referrer).origin : ""; } catch (e) {} return (o || "") + "/upload/?project=" + encodeURIComponent(S.pid || ""); }
+function picker(name, label, cur, ph) { const w = S.wiz; return `<div class="fld picker"><label>${label}</label><button class="pbtn" data-a="menu" data-m="${name}" aria-haspopup="listbox" aria-expanded="${w.menu === name}" ${w.q && name !== "acq" ? "disabled" : ""}>${cur ? esc(cur) : `<em>${ph}</em>`}<span class="vi vi-chevron-down"></span></button>${w.menu === name ? menuHtml(name) : ""}</div>`; }
+function menuHtml(name) {
+  const w = S.wiz, cnt = (fn) => { const n = S.queries.filter(q => q.status === "open" && fn(q)).length; return n ? `<span class="tag o">${n} open ${n === 1 ? "query" : "queries"}</span>` : ""; };
+  if (name === "subj") {
+    const subs = S.subjects.slice().sort((a, b) => (S.queries.some(q => q.status === "open" && q.sid === b._id) - S.queries.some(q => q.status === "open" && q.sid === a._id)) || String(a.label).localeCompare(String(b.label)));
+    return `<div class="menu" role="listbox"><div style="padding:6px"><input type="text" id="newSubject" placeholder="Add New Subject…" value="${esc(w.newSubject)}" style="width:100%"><div class="hint ${subjHint().cls}" id="subjHint">${esc(subjHint().text)}</div>${w.newSubject && !subjHint().bad ? `<button class="btn sec" data-a="useNewSubj" style="margin-top:6px">Use ${esc(w.newSubject)}</button>` : ""}</div>${subs.map(s => `<button class="opt" role="option" data-a="pickSubj" data-id="${esc(s._id)}"><span>${esc(s.label)}</span>${cnt(q => q.sid === s._id)}</button>`).join("")}</div>`;
+  }
+  if (name === "ses") {
+    const ses = S.sessions[w.sid] || [], have = new Set(ses.map(s => s.label)), missing = (S.cfg.visits || []).filter(v => !have.has(v));
+    return `<div class="menu" role="listbox">${ses.map(z => `<button class="opt" role="option" data-a="pickSes" data-id="${esc(z._id)}"><span>${esc(z.label)} <span class="tag g">received</span></span>${cnt(q => q.sid === w.sid && (q.anchor.zid === z._id || q.visit === z.label))}</button>`).join("")}
+      ${missing.map(v => `<button class="opt" role="option" data-a="pickNewSes" data-l="${esc(v)}"><span>${esc(v)} <span class="tag s">not received</span></span>${cnt(q => q.sid === w.sid && q.visit === v)}</button>`).join("")}
+      <div style="padding:6px"><input type="text" id="newSession" placeholder="Other visit name…" style="width:100%"></div></div>`;
+  }
+  const acqs = S.acqs[w.zid] || [];
+  return `<div class="menu" role="listbox"><button class="opt add" data-a="pickAcq" data-id=""><span>One new acquisition per series${w.q ? " (keeps the first upload as it was)" : ""}</span></button>${acqs.map(a => `<button class="opt" role="option" data-a="pickAcq" data-id="${esc(a._id)}"><span>Add to ${esc(a.label)}</span>${cnt(q => q.anchor.id === a._id)}</button>`).join("")}</div>`;
+}
+function subjHint() {
+  const v = S.wiz.newSubject.trim(), pat = S.cfg.subject_pattern;
+  if (!v) return { text: pat ? "Format: " + patExample(pat) : "", cls: "" };
+  if (S.subjects.some(s => s.label === v)) return { text: v + " already exists; pick it from the list.", cls: "w", bad: true };
+  if (pat) { try { if (!new RegExp(pat).test(v)) return { text: `Doesn't match the study's subject format (${patExample(pat)}). A wrong ID here becomes a query later.`, cls: "e", bad: true }; } catch (e) {} }
+  return { text: "New subject " + v, cls: "" };
+}
+const patExample = p => p === "^\\d{4}-\\d{3}$" ? "0000-000, e.g. 2001-006" : p;
+function renderWizard() {
+  const w = S.wiz; if (!w) return "";
+  const q = w.q, site = S.project ? S.project.label : "";
+  const subjLabel = w.sid ? (S.subjects.find(s => s._id === w.sid) || {}).label : w.newSubject && w.subjOk ? w.newSubject + " (new)" : "";
+  const sesLabel = w.zid ? w.sessionLabel : w.newSession ? w.newSession + " (new)" : "";
+  const acqLabel = w.aid ? "Add to " + ((S.acqs[w.zid] || []).find(a => a._id === w.aid) || {}).label : "One new acquisition per series";
+  const ready2 = (w.sid || (w.newSubject && w.subjOk)) && (w.zid || w.newSession);
+  const gl = S.cfg.guideline || {}, glText = Object.keys(gl).map(k => gl[k].note).filter(Boolean).join("; ");
+  const picked = w.series.filter(g => g.include), nFiles = picked.reduce((n, g) => n + g.files.length, 0);
+  if (w.stage === "upload" || w.stage === "done" || w.stage === "error") return renderProgress();
+  return `<div class="card">
+    <div class="row" style="margin:0 0 12px"><button class="btn txt" data-a="home"><span class="vi vi-chevron-back"></span> Back to queries</button>${q ? `<span class="mono" style="color:var(--typography-light)">${esc(q.id)}</span>` : ""}</div>
+    <div class="step done"><div class="n"><span class="vi vi-done-check"></span></div><div><h3>${q ? "Answering query " + esc(q.id) : "Select Project"}</h3><small>${q ? "Opened from the query. Site, subject and visit are filled in for you." : "Your site is the project."}</small>
+      <div class="f"><div class="fld"><label>Group</label><div class="pbtn" aria-disabled="true">${esc(S.groupLabel || (S.project && S.project.group) || "")}</div></div><div class="fld"><label>Project</label><div class="pbtn" aria-disabled="true">${esc(site)}</div></div></div></div></div>
+    <div class="step ${ready2 ? "done" : "cur"}"><div class="n">2</div><div><h3>Select Acquisition</h3><small>Subject, visit, and where the files go.</small>
+      <div class="f">${picker("subj", "Subject", subjLabel, "Select Subject…")}${picker("ses", "Session", sesLabel, w.sid || w.subjOk ? "Select Session…" : "Pick a subject first")}${picker("acq", "Acquisition", ready2 ? acqLabel : "", "Pick a session first")}</div>
+      ${q ? `<div class="hint">${q.home.type === "acquisition" ? "The first upload stays as it was, for the record. The new copy is linked to the query." : "Files go in as new acquisitions on this visit."}</div>` : ""}</div></div>
+    <div class="step ${ready2 ? "cur" : ""}"><div class="n">3</div><div><h3>Source Data</h3><small>Choose what data you would like to upload. You can add several series at once.</small>
+      ${q ? `<div class="alert qy"><h4>Query ${esc(q.id)} · ${esc(q.type)} · open ${days(q.at)} days</h4><p>${esc((q.msgs[0] || {}).text)}</p><div class="th">From ${esc(ROLE[q.from] || q.from)}, ${esc(new Date(q.at).toLocaleDateString())}${q.expect ? " · Expected: " + esc(q.expect) : ""}</div></div>` : ""}
+      ${glText && !q ? `<div class="alert info">Imaging guideline: ${esc(glText)}.</div>` : ""}
+      ${S.live ? `<div class="alert err"><h4>This harness does not de-identify</h4><p>Flywheel Upload applies the project's de-identification profile in your browser before sending. This test app sends files as they are. Use it only with de-identified or test data.</p><label style="display:flex;gap:8px;margin-top:8px;align-items:center"><input type="checkbox" id="ack" ${w.ack ? "checked" : ""}> These files are de-identified or test data</label></div>` : `<div class="alert info">De-identification Profile Configured. De-identification will occur. (Demo)</div>`}
+      ${ready2 ? `<div class="drop" id="drop"><span class="vi vi-download" style="transform:rotate(180deg)"></span><b>Drag & Drop</b><div class="hint">Drop files or a folder here, or choose them.</div>
+        <div class="row" style="justify-content:center"><label class="btn sec"><input type="file" id="pickFolder" webkitdirectory multiple hidden>Add Folder</label><label class="btn sec"><input type="file" id="pickFiles" multiple hidden>Add Files</label>${S.ext.demo ? `<button class="btn sec" data-a="samples">Add Sample Files</button>` : ""}</div>
+        ${w.reading ? `<div class="hint">Reading headers ${w.reading.done} of ${w.reading.total}…</div>` : ""}
+        ${w.series.length ? `<div class="ser">${w.series.map((g, i) => `<div class="r"><input type="checkbox" data-a="inc" data-i="${i}" ${g.include ? "checked" : ""} aria-label="Include ${esc(g.other ? "other files" : g.meta.SeriesDescription)}"><div><b>${esc(g.other ? "Other files" : (g.meta.SeriesDescription || "Series") + " · " + (g.meta.Modality || ""))}</b> <span class="hint" style="display:inline">${g.files.length} files · ${fmtSize(g.files.reduce((n, f) => n + (f.size || 0), 0))}</span>${(g.checks || []).map(([c, t]) => `<div class="chk ${c}">${c === "ok" ? "✓" : c === "bd" ? "✕" : "!"} ${esc(t)}</div>`).join("")}</div><button class="ib" data-a="rmSer" data-i="${i}" aria-label="Remove"><span class="vi vi-close"></span></button></div>`).join("")}</div>` : ""}
+      </div>` : ""}
+      ${q ? `<label class="fld" style="display:block;margin-top:12px"><span style="font-weight:600;font-size:13px">Note to the ${esc((ROLE[q.from] || "reviewer").toLowerCase())} (optional)</span><textarea id="note" placeholder="What you changed, in a sentence.">${esc(w.note)}</textarea></label>` : ""}
+      <div class="row">${q ? `<span><button class="btn txt" data-a="reply" data-q="${esc(q.id)}">Reply without files</button><button class="btn txt" data-a="cant" data-q="${esc(q.id)}">Can't provide this</button></span>` : "<span></span>"}
+        <button class="btn pri" data-a="upload" ${ready2 && picked.length && (w.ack || !S.live) && !w.reading ? "" : "disabled"}>${q ? "Upload and Answer Query" : "Upload"}${nFiles ? ` (${nFiles} files)` : ""}</button></div>
+    </div></div>
+    <div class="step"><div class="n">4</div><div><h3>Upload</h3><small>Send the files and watch progress.</small></div></div>
+  </div>`;
+}
+function renderProgress() {
+  const w = S.wiz, q = w.q;
+  if (w.stage === "done") return `<div class="card receipt"><span class="vi vi-done-check-tracked"></span><h2 style="justify-content:center">${q ? "Query " + esc(q.id) + " answered" : "Upload complete"}</h2>
+    <p class="sub">${w.prog.length} series sent to ${esc(w.subjectLabel || w.newSubject)} · ${esc(w.sessionLabel || w.newSession)}${q ? `. ${esc(ROLE[q.from] || "The reviewer")} will check the new files and close the query.` : "."}</p>
+    ${(w.made || []).length ? `<p class="hint">New: ${w.made.map(a => esc(a.label)).join(", ")}</p>` : ""}<div class="row" style="justify-content:center"><button class="btn pri" data-a="home">Back to Queries</button><button class="btn sec" data-a="wiz">Upload More</button></div></div>`;
+  return `<div class="card"><h2>${w.stage === "error" ? "Upload stopped" : "Uploading…"}</h2>${w.stage === "error" ? `<div class="alert err"><p>${esc(w.err)}</p></div><p class="hint">Series marked done are saved. ${q ? "The query was not answered yet." : ""}</p>` : `<p class="sub">Keep this window open until it finishes.</p>`}
+    <div id="prog">${progRows()}</div>${w.stage === "error" ? `<div class="row"><button class="btn sec" data-a="home">Back to Queries</button><button class="btn pri" data-a="retry">Try Again</button></div>` : ""}</div>`;
+}
+const progRows = () => S.wiz.prog.map(p => `<div style="margin:10px 0"><div class="row" style="margin:0"><b style="font-size:13px">${esc(p.name)}</b><span class="hint" style="margin:0">${p.state === "done" ? "Done" : p.state === "uploading" ? Math.round(p.p * 100) + "%" : esc(p.state)}</span></div><div class="bar"><i style="width:${Math.round(p.p * 100)}%"></i></div></div>`).join("");
+function renderProg() { const el = $("#prog"); if (el) el.innerHTML = progRows(); }
+function renderDlg() {
+  const d = S.dlg; if (!d) return "";
+  const q = S.queries.find(x => x.id === d.q); if (!q) return "";
+  const cant = d.kind === "cant", ro = q.status !== "open";
+  return `<div class="dlg" data-a="dlgbg"><div role="dialog" aria-modal="true" aria-labelledby="dlgT"><h3 id="dlgT">${esc(q.id)} · ${esc(q.type)}</h3><p class="sub">${qTitle(q)} · ${esc(q.status)}</p>
+    <ul class="thread">${q.msgs.map(m => `<li class="${m.by === "site" ? "site" : ""}"><small>${esc(ROLE[m.by] || m.by)} · ${esc(new Date(m.at).toLocaleDateString())} · ${esc(m.kind || "")}</small>${esc(m.text)}${m.files ? `<small>Files: ${m.files.map(f => esc(f.name) + " (" + f.count + ")").join(", ")}</small>` : ""}${m.unavailable ? `<small>Marked as can't provide</small>` : ""}</li>`).join("")}</ul>
+    ${ro ? `<div class="row"><span class="hint">${q.status === "answered" ? "Answered. Only the person who raised it can close or reopen it." : "Closed."}</span><button class="btn sec" data-a="dlgx">Close</button></div>` :
+    `<label style="font-weight:600;font-size:13px">${cant ? "Why can't this be provided?" : "Your reply"}</label><textarea id="dlgText" placeholder="${cant ? "e.g. The visit was not done: subject withdrew on 2 Dec." : "Answer in a sentence or two."}"></textarea>
+     <div class="row"><button class="btn txt" data-a="${cant ? "reply" : "cant"}" data-q="${esc(q.id)}">${cant ? "Reply instead" : "Can't provide this"}</button><span><button class="btn sec" data-a="dlgx">Cancel</button> <button class="btn pri" data-a="send" data-q="${esc(q.id)}">${cant ? "Send as Can't Provide" : "Send Reply"}</button></span></div>`}
+  </div></div>`;
+}
+function renderSide() {
+  const el = $("#side"); if (!el) return;
+  el.className = "side" + (S.side ? " on" : "");
+  if (S.side === "diag") {
+    el.innerHTML = `<header><b>Diagnostics</b><button class="ib" data-a="side" data-s="diag" aria-label="Close diagnostics"><span class="vi vi-close"></span></button></header><section><p>${S.log.length} calls this session. Harness only.</p><table class="diag mono" style="width:100%;border-collapse:collapse">${S.log.slice(0, 80).map(r => `<tr><td>${esc(r.method)}</td><td>${esc(r.path)}<br><span style="color:var(--typography-light)">${esc(r.sample || "")}</span></td><td>${esc(r.status)}</td><td>${r.ms}ms</td></tr>`).join("")}</table></section>`;
+    return;
+  }
+  if (S.side !== "info") { el.innerHTML = ""; return; }
+  const open = S.queries.filter(q => q.status === "open").length;
+  el.innerHTML = `<header><b>Info</b><button class="ib" data-a="side" data-s="info" aria-label="Close info"><span class="vi vi-close"></span></button></header>
+  <section><h4>Context</h4><p>Site (project): ${esc(S.project ? S.project.label : "none")}</p><p>${S.subjects.length} subjects · ${open} open queries</p><p>Signed in as ${esc(S.me ? S.me._id : "")}</p><p>Queries show the raiser's role only, never a person or another site's data.</p></section>
+  <section><h4>Application</h4><p>Site Upload ${esc(BUILD.version)} <span class="mono">(${esc(BUILD.commit)})</span></p><p>Built ${esc(BUILD.built)} UTC</p><p>Mode: ${S.live ? "Live" : "Demo, synthetic data"}</p><p>Tier: Research Preview (not validated)</p></section>
+  <section><h4>Algorithms</h4><p>None. No gear output is shown. Upload checks are simple header rules, listed under Method.</p></section>
+  <section><h4>Method</h4><ul><li>Open queries come from each subject's <span class="mono">info.fw_query_index</span>, then the full record from <span class="mono">info.fw_queries</span> on the container it points at (shared with Reader Shell, Task Admin, Subject View).</li><li>Age = whole days since the query was raised. Amber from 3 days, red from 7 (sample limits).</li><li>Answering adds a message from the Site role and sets status to answered. This app never closes or reopens.</li><li>Checks read DICOM headers in the browser: patient ID vs subject, scan date, slice thickness vs the project's <span class="mono">info.site_upload.guideline</span>, scout images, burned-in text, names left in the header.</li><li>DICOM series are zipped per series and uploaded as one new acquisition each, so earlier uploads are never overwritten.</li></ul></section>
+  <section><h4>Libraries</h4><ul><li><a href="https://www.npmjs.com/package/@flywheel-io/extension" target="_blank" rel="noopener noreferrer">Flywheel Extension SDK</a> 0.14.9</li><li><a href="https://github.com/cornerstonejs/dicomParser" target="_blank" rel="noopener noreferrer">dicom-parser</a> 1.8.21, MIT</li><li><a href="https://github.com/Stuk/jszip" target="_blank" rel="noopener noreferrer">JSZip</a> 3.10.1, MIT or GPLv3 (dual)</li><li>Flywheel Vision Design System tokens and icon font</li><li>Built with a Python concatenation script (build.py)</li></ul></section>
+  <section><h4>Data</h4><p>${S.live ? "Live data from this Flywheel site." : "Synthetic: made-up subjects 2001-001 to 2001-005 at Site B. No study data."}</p></section>`;
+}
+function render() {
+  const r = route();
+  $("#modeTag").outerHTML = `<span id="modeTag" class="tag ${S.live ? "live" : "demo"}">${S.live ? "Live" : "Demo"}</span>`;
+  const sel = $("#proj");
+  sel.innerHTML = S.projects.map(p => `<option value="${esc(p._id)}" ${p._id === S.pid ? "selected" : ""}>${esc(p.label)}</option>`).join("");
+  sel.disabled = r.page === "upload";
+  $("#main").innerHTML = `<div class="col">${r.page === "upload" ? renderWizard() : renderQueue()}</div>${renderDlg()}`;
+  renderSide();
+  const drop = $("#drop");
+  if (drop) {
+    drop.ondragover = e => { e.preventDefault(); drop.classList.add("over"); };
+    drop.ondragleave = () => drop.classList.remove("over");
+    drop.ondrop = async e => { e.preventDefault(); drop.classList.remove("over"); addFiles(await droppedFiles(e.dataTransfer)); };
+  }
+  ["#pickFolder", "#pickFiles"].forEach(s => { const i = $(s); if (i) i.onchange = () => addFiles(i.files); });
+  const ns = $("#newSubject"); if (ns) { ns.oninput = () => { S.wiz.newSubject = ns.value.trim(); const h = subjHint(), el = $("#subjHint"); el.textContent = h.text; el.className = "hint " + h.cls; }; ns.onkeydown = e => { if (e.key === "Enter" && !subjHint().bad && S.wiz.newSubject) useNewSubject(); }; }
+  const nz = $("#newSession"); if (nz) nz.onkeydown = e => { if (e.key === "Enter" && nz.value.trim()) { S.wiz.newSession = nz.value.trim(); S.wiz.sessionLabel = S.wiz.newSession; S.wiz.zid = null; S.wiz.menu = null; render(); } };
+  const note = $("#note"); if (note) note.oninput = () => { S.wiz.note = note.value; };
+  const ack = $("#ack"); if (ack) ack.onchange = () => { S.wiz.ack = ack.checked; render(); };
+  $("#foot").innerHTML = `<span>Site Upload ${esc(BUILD.version)} (${esc(BUILD.commit)})</span><span>Research Preview</span><span>${S.live ? "Live" : "Demo data · synthetic"}</span>${S.lastLoad ? `<span>Updated ${new Date(S.lastLoad).toLocaleTimeString()}</span>` : ""}`;
+}
+async function droppedFiles(dt) {
+  const items = Array.from(dt.items || []).map(i => i.webkitGetAsEntry && i.webkitGetAsEntry()).filter(Boolean);
+  if (!items.length) return Array.from(dt.files || []);
+  const out = [];
+  const walk = async en => { if (en.isFile) out.push(await new Promise((res, rej) => en.file(res, rej))); else if (en.isDirectory) { const rd = en.createReader(); let batch; do { batch = await new Promise((res, rej) => rd.readEntries(res, rej)); for (const c of batch) await walk(c); } while (batch.length); } };
+  for (const en of items) await walk(en);
+  return out;
+}
+function useNewSubject() { const w = S.wiz; w.sid = null; w.subjOk = true; w.subjectLabel = w.newSubject; w.zid = null; w.sessionLabel = ""; w.menu = null; render(); }
+let toastT;
+function toast(t) { let el = $(".toast"); if (!el) { el = document.createElement("div"); el.className = "toast"; el.setAttribute("role", "status"); document.body.appendChild(el); } el.textContent = t; clearTimeout(toastT); toastT = setTimeout(() => el.remove(), 4200); }
+
+/* ---------- Events ---------- */
+document.addEventListener("click", async e => {
+  const b = e.target.closest("[data-a]"); if (!b) { if (S.wiz && S.wiz.menu && !e.target.closest(".picker")) { S.wiz.menu = null; render(); } return; }
+  const a = b.dataset.a, w = S.wiz;
+  if (a === "dlgbg" && e.target !== b) return;
+  if (a === "tab") { S.tab = b.dataset.t; render(); }
+  else if (a === "reload") loadSite(S.pid);
+  else if (a === "home") { S.wiz = null; S.dlg = null; go("#/queue"); }
+  else if (a === "wiz") { S.dlg = null; go(b.dataset.q ? "#/upload?q=" + encodeURIComponent(b.dataset.q) : "#/upload"); }
+  else if (a === "reply" || a === "cant") { S.dlg = { q: b.dataset.q, kind: a }; render(); const t = $("#dlgText"); if (t) t.focus(); }
+  else if (a === "dlgx" || a === "dlgbg") { S.dlg = null; render(); }
+  else if (a === "send") {
+    const q = S.queries.find(x => x.id === b.dataset.q), text = ($("#dlgText") || {}).value || "", cant = S.dlg.kind === "cant";
+    if (!text.trim()) { toast(cant ? "Say why it can't be provided." : "Write a reply first."); return; }
+    b.disabled = true;
+    try { await answer(q, (cant ? "Can't provide: " : "") + text.trim(), cant ? { unavailable: true } : null); S.dlg = null; toast(`${q.id} answered`); if (S.wiz) { S.wiz = null; go("#/queue"); } render(); loadSite(S.pid, true); }
+    catch (err) { b.disabled = false; toast("Couldn't save the answer: " + ((err && err.message) || err)); }
+  }
+  else if (a === "side") { S.side = S.side === b.dataset.s ? null : b.dataset.s; document.querySelectorAll("[data-a=side]").forEach(x => x.setAttribute("aria-pressed", S.side === x.dataset.s)); renderSide(); }
+  else if (a === "menu") {
+    w.menu = w.menu === b.dataset.m ? null : b.dataset.m;
+    if (w.menu === "ses" && w.sid) await sessionsOf(w.sid);
+    if (w.menu === "ses" && !w.sid && !w.subjOk) w.menu = null;
+    if (w.menu === "acq" && w.zid) await acqsOf(w.zid);
+    if (w.menu === "acq" && !(w.zid || w.newSession)) w.menu = null;
+    render(); const ns = $("#newSubject"); if (ns && w.menu === "subj") ns.focus();
+  }
+  else if (a === "pickSubj") { const s = S.subjects.find(x => x._id === b.dataset.id); w.sid = s._id; w.subjectLabel = s.label; w.subjOk = false; w.newSubject = ""; w.zid = null; w.newSession = ""; w.sessionLabel = ""; w.aid = null; w.menu = null; w.series.forEach(checkSeries); render(); }
+  else if (a === "useNewSubj") useNewSubject();
+  else if (a === "pickSes") { const z = (S.sessions[w.sid] || []).find(x => x._id === b.dataset.id); w.zid = z._id; w.sessionLabel = z.label; w.newSession = ""; w.aid = null; w.menu = null; render(); }
+  else if (a === "pickNewSes") { w.zid = null; w.newSession = b.dataset.l; w.sessionLabel = b.dataset.l; w.aid = null; w.menu = null; render(); }
+  else if (a === "pickAcq") { w.aid = b.dataset.id || null; w.menu = null; render(); }
+  else if (a === "samples") { window.SU_DEMO.samples().forEach(g => { if (!w.series.some(x => x.key === g.key)) w.series.push(Object.assign(g, { other: false })); }); w.series.forEach(checkSeries); render(); }
+  else if (a === "inc") { w.series[+b.dataset.i].include = b.checked; render(); }
+  else if (a === "rmSer") { w.series.splice(+b.dataset.i, 1); render(); }
+  else if (a === "upload" || a === "retry") runUpload();
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape") { if (S.dlg) { S.dlg = null; render(); } else if (S.wiz && S.wiz.menu) { S.wiz.menu = null; render(); } } });
+window.addEventListener("hashchange", () => { const r = route(); if (r.page === "upload") startWizard(r.q); else { S.wiz = null; render(); } });
+let refT = 0;
+const refresh = () => { if (!S.pid || S.wiz || S.dlg || Date.now() - refT < 4000) return; refT = Date.now(); loadSite(S.pid, true); };
+document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
+window.addEventListener("focus", refresh);
+setInterval(refresh, 30000);
+
+/* ---------- Boot ---------- */
+async function boot() {
+  $("#proj").onchange = e => { S.queries = []; S.sessions = {}; S.acqs = {}; loadSite(e.target.value); };
+  const u = new URL(location.href), wantDemo = u.searchParams.get("demo") === "1" || location.hash === "#demo" || window.parent === window;
+  if (wantDemo) { S.ext = window.SU_DEMO.ext; S.live = false; if (location.hash === "#demo") history.replaceState(null, "", "#/queue"); }
+  else {
+    try {
+      const ext = await Promise.race([Flywheel.initExtension(FW_CHROME.initOptions({ scope: "ReadWrite", validateOrigin: o => /^https:\/\/[a-z0-9.-]+\.flywheel\.io$/.test(o) })), new Promise((_, rej) => setTimeout(() => rej(new Error("Flywheel didn't answer within 10 s")), 10000))]);
+      FW_CHROME.apply(ext); S.ext = ext; S.live = true;
+    } catch (e) { S.loading = false; S.err = "Couldn't connect to Flywheel: " + ((e && e.message) || e) + ". Open with ?demo=1 to see the demo."; render(); return; }
+  }
+  try {
+    S.me = await api("GET", "/api/users/self");
+    S.projects = ((await api("GET", "/api/projects", { limit: 500 })) || []).sort((a, b) => String(a.label).localeCompare(String(b.label)));
+    const c = S.ext.container || {}, launched = c.container_type === "project" ? c._id : (c.parents || {}).project;
+    const pid = (S.projects.find(p => p._id === launched) || S.projects[0] || {})._id;
+    if (!pid) { S.loading = false; S.err = "You don't have access to any projects on this site."; render(); return; }
+    S.pid = pid; render();
+    const g = (S.projects.find(p => p._id === pid) || {}).group; if (g) api("GET", "/api/groups/" + g, null, null, { soft: true }).then(x => { S.groupLabel = x && x.label; });
+    await loadSite(pid);
+    const r = route(); if (r.page === "upload") startWizard(r.q);
+  } catch (e) { S.loading = false; S.err = "Couldn't start: " + ((e && e.message) || e); render(); }
+}
+boot();
+}
+</script>
+</body></html>
