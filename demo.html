@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="vision-dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en" class="vision-light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Site Upload</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -49,7 +49,7 @@ body{background:var(--page-shaded);color:var(--typography-base);font:14px/1.45 I
 button,input,select,textarea{font:inherit;color:inherit}
 a{color:var(--primary-base)}
 .app{display:grid;grid-template-rows:52px 1fr auto;height:100vh}
-.top{display:flex;align-items:center;gap:10px;padding:0 calc(16px + var(--fw-host-close)) 0 14px;background:var(--card-header);border-bottom:1px solid var(--separations-base)}
+.top{display:flex;align-items:center;gap:10px;padding:0 calc(16px + var(--fw-host-close)) 0 14px;background:var(--card-background);border-bottom:1px solid var(--separations-base)}
 .top .mk{display:grid;place-items:center;width:30px;height:30px}
 .top h1{font-size:15px;font-weight:600;margin:0;white-space:nowrap}
 .top .sp{flex:1}
@@ -157,6 +157,7 @@ textarea{width:100%;min-height:64px;resize:vertical}
 @media(max-width:700px){.side{position:fixed;inset:52px 0 0 auto;width:min(360px,100%);z-index:8}.q{grid-template-columns:6px minmax(0,1fr)}.q .acts{grid-column:2;justify-content:flex-start}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<script>try{if(localStorage.getItem("su-theme")==="dark")document.documentElement.className="vision-dark"}catch(e){}</script>
 <script src="https://cdn.flywheel.io/sdk/extension/flywheel-extension-0.14.9.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/dicom-parser@1.8.21/dist/dicomParser.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
@@ -167,6 +168,7 @@ textarea{width:100%;min-height:64px;resize:vertical}
     <select id="proj" class="sel" aria-label="Site (project)"></select>
     <span id="modeTag" class="tag demo">Demo</span>
     <span class="sp"></span>
+    <button class="ib" data-a="theme" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><span class="vi vi-moon-night-mode"></span></button>
     <button class="ib" data-a="side" data-s="diag" aria-label="Diagnostics" title="Diagnostics" aria-pressed="false"><span class="vi vi-settings-gear"></span></button>
     <button class="ib" data-a="side" data-s="info" aria-label="Info" title="Info and About" aria-pressed="false"><span class="vi vi-information-circle"></span></button>
   </header>
@@ -175,7 +177,7 @@ textarea{width:100%;min-height:64px;resize:vertical}
 </div>
 <script>
 window.__FORCE_DEMO__ = true;
-window.__BUILD__ = {"version": "0.1.0", "commit": "6296f5d", "built": "2026-12-16 20:44"};
+window.__BUILD__ = {"version": "0.1.1", "commit": "537215a", "built": "2026-12-16 20:45"};
 window.FW_CHROME = { fullWidth: true, hideHostClose: false,
   initOptions(o) { if (this.hideHostClose) o.hideCloseButton = true; return o; },
   apply(ext) { const d = document.documentElement; d.classList.add('fw-embedded');
@@ -614,6 +616,7 @@ document.addEventListener("click", async e => {
   const b = e.target.closest("[data-a]"); if (!b) { if (S.wiz && S.wiz.menu && !e.target.closest(".picker")) { S.wiz.menu = null; render(); } return; }
   const a = b.dataset.a, w = S.wiz;
   if (a === "dlgbg" && e.target !== b) return;
+  if (a === "theme") { const d = document.documentElement, dark = d.classList.contains("vision-dark"); d.classList.replace(dark ? "vision-dark" : "vision-light", dark ? "vision-light" : "vision-dark"); b.setAttribute("aria-pressed", !dark); try { localStorage.setItem("su-theme", dark ? "light" : "dark"); } catch (err) {} return; }
   if (a === "tab") { S.tab = b.dataset.t; render(); }
   else if (a === "reload") loadSite(S.pid);
   else if (a === "home") { S.wiz = null; S.dlg = null; go("#/queue"); }
