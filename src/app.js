@@ -350,6 +350,7 @@ document.addEventListener("click", async e => {
   const b = e.target.closest("[data-a]"); if (!b) { if (S.wiz && S.wiz.menu && !e.target.closest(".picker")) { S.wiz.menu = null; render(); } return; }
   const a = b.dataset.a, w = S.wiz;
   if (a === "dlgbg" && e.target !== b) return;
+  if (a === "theme") { const d = document.documentElement, dark = d.classList.contains("vision-dark"); d.classList.replace(dark ? "vision-dark" : "vision-light", dark ? "vision-light" : "vision-dark"); b.setAttribute("aria-pressed", !dark); try { localStorage.setItem("su-theme", dark ? "light" : "dark"); } catch (err) {} return; }
   if (a === "tab") { S.tab = b.dataset.t; render(); }
   else if (a === "reload") loadSite(S.pid);
   else if (a === "home") { S.wiz = null; S.dlg = null; go("#/queue"); }

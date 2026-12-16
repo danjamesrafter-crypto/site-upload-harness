@@ -7,7 +7,7 @@ body{background:var(--page-shaded);color:var(--typography-base);font:14px/1.45 I
 button,input,select,textarea{font:inherit;color:inherit}
 a{color:var(--primary-base)}
 .app{display:grid;grid-template-rows:52px 1fr auto;height:100vh}
-.top{display:flex;align-items:center;gap:10px;padding:0 calc(16px + var(--fw-host-close)) 0 14px;background:var(--card-header);border-bottom:1px solid var(--separations-base)}
+.top{display:flex;align-items:center;gap:10px;padding:0 calc(16px + var(--fw-host-close)) 0 14px;background:var(--card-background);border-bottom:1px solid var(--separations-base)}
 .top .mk{display:grid;place-items:center;width:30px;height:30px}
 .top h1{font-size:15px;font-weight:600;margin:0;white-space:nowrap}
 .top .sp{flex:1}
